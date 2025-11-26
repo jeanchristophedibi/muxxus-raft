@@ -9,6 +9,7 @@ export type SolutionFeature = {
   icon: string;
   title: string;
   description: string;
+  highlights: string[];
 };
 
 export const enterpriseFeatures: SolutionFeature[] = [

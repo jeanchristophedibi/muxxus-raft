@@ -60,7 +60,7 @@ const DevelopersSection = () => {
           <CodeBlock>{codeExample}</CodeBlock>
         </CodeSection>
         <TestimonialSection>
-          <div className="testimonial-quote">"{testimonial.quote}"</div>
+          <div className="testimonial-quote">&ldquo;{testimonial.quote}&rdquo;</div>
           <div className="testimonial-author">{testimonial.author}</div>
           <div className="testimonial-role">{testimonial.role}</div>
         </TestimonialSection>
