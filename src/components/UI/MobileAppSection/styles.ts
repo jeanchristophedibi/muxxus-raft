@@ -88,7 +88,18 @@ export const FeatureCard = styled.div`
   }
 
   .feature-icon {
-    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+
+    img {
+      filter: brightness(0) invert(1);
+      width: 100%;
+      height: 100%;
+    }
   }
 
   .feature-title-row {

@@ -16,9 +16,8 @@ import {
   TransferAmount,
   TransferArrow,
   TransferButton,
-  StatsGrid,
-  StatCard,
 } from './styles';
+import Image from 'next/image';
 import { MaskText } from '@/components';
 import { useIsMobile } from '../../../../libs/useIsMobile';
 import {
@@ -27,7 +26,6 @@ import {
   mobileHeaderPhrase,
   mobileParagraphPhrase,
   features,
-  stats,
 } from './constants';
 
 const MobileAppSection = () => {
@@ -55,7 +53,9 @@ const MobileAppSection = () => {
             {features.map((feature, index) => (
               <FeatureCard key={index}>
                 <div className="feature-header">
-                  <span className="feature-icon">{feature.icon}</span>
+                  <div className="feature-icon">
+                    <Image src={feature.icon} alt={feature.title} width={24} height={24} />
+                  </div>
                   <div className="feature-title-row">
                     <span className="feature-title">{feature.title}</span>
                     <span className="feature-subtitle">{feature.subtitle}</span>
@@ -66,15 +66,6 @@ const MobileAppSection = () => {
             ))}
           </FeaturesGrid>
           <CTAButton>Télécharger maintenant</CTAButton>
-          <StatsGrid>
-            {stats.map((stat, index) => (
-              <StatCard key={index}>
-                <div className="stat-label">{stat.label}</div>
-                <div className="stat-value">{stat.value}</div>
-                <div className="stat-change">{stat.change}</div>
-              </StatCard>
-            ))}
-          </StatsGrid>
         </Content>
         <MobilePreview>
           <PhoneMockup>

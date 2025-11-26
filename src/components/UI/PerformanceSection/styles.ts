@@ -83,10 +83,7 @@ export const MainStatCard = styled.div`
     font-size: 3rem;
     font-weight: 500;
     margin-bottom: 0.5rem;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    color: #ffffff;
   }
 
   .stat-label {

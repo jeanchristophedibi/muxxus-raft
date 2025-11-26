@@ -3,7 +3,13 @@ import { styled } from 'styled-components';
 import hero_background from '../../../../public/images/grid_background.png';
 
 export const Wrapper = styled.section`
-  margin-top: 6.25rem;
+  margin-top: 1 rem;
+  min-height: calc(100vh - 6.25rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 2vh;
 `;
 
 export const Inner = styled.div`
@@ -11,11 +17,14 @@ export const Inner = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   max-width: 56rem;
   margin: 0 auto;
   text-align: center;
-  background-position: top center;
+  background-position: center center;
   background-size: contain;
+  width: 100%;
+  padding: 2rem 1rem;
 `;
 
 export const Pill = styled.div`
